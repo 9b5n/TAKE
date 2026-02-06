@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <style>
+    :root {
+      --section-margin: 20px;
+      --section-padding: 15px;
+      --bg-color: lightgray;
+    }
+
+    section {
+      margin: var(--section-margin);
+      padding: var(--section-padding);
+      background-color: var(--bg-color);
+    }
+
+    button {
+      padding: 10px;
+    }
+  </style>
+</head>
+
+<body>
+  <button onclick="changeSpacing()">Change Spacing</button>
+
+  <section>Section One</section>
+  <section>Section Two</section>
+
+  <script>
+    function changeSpacing() {
+      document.documentElement.style.setProperty('--section-margin', '40px');
+      document.documentElement.style.setProperty('--section-padding', '30px');
+    }
+  </script>
+</body>
+</html>
